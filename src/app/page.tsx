@@ -1,3 +1,9 @@
+import { VideoSlider } from "@/components/video-slider";
+
 export default function Home() {
-  return <></>;
+  return (
+    <main>
+      <VideoSlider />
+    </main>
+  );
 }
