@@ -1,13 +1,11 @@
 import Link from 'next/link';
-import { MountainIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 export function Header() {
   return (
     <header className="absolute top-0 left-0 right-0 z-50 flex h-20 items-center justify-between px-4 md:px-6 bg-transparent text-white">
       <Link href="/" className="flex items-center gap-2" prefetch={false}>
-        <MountainIcon className="h-6 w-6" />
-        <span className="text-lg font-semibold">MotionMaster</span>
+      <img className='pl-6' src={'/videos/techmine_logo-white.png'} alt="My Logo" width={230} />
       </Link>
       <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
         <Link href="#" className="hover:underline hover:underline-offset-4" prefetch={false}>

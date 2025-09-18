@@ -84,10 +84,10 @@ export function VideoSlider() {
           <ChevronLeft className="h-8 w-8" />
           <span className="sr-only">Previous slide</span>
         </Button>
-        <Button variant="ghost" size="icon" onClick={togglePlayPause} className="text-accent hover:bg-accent/20 hover:text-accent rounded-full backdrop-blur-sm bg-black/20 h-16 w-16 border-2 border-accent/50">
+        {/* <Button variant="ghost" size="icon" onClick={togglePlayPause} className="text-accent hover:bg-accent/20 hover:text-accent rounded-full backdrop-blur-sm bg-black/20 h-16 w-16 border-2 border-accent/50">
           {isPlaying ? <Pause className="h-8 w-8" /> : <Play className="h-8 w-8 ml-1" />}
           <span className="sr-only">{isPlaying ? "Pause" : "Play"}</span>
-        </Button>
+        </Button> */}
         <Button variant="ghost" size="icon" onClick={handleNext} className="text-accent hover:bg-accent/20 hover:text-accent rounded-full backdrop-blur-sm bg-black/20">
           <ChevronRight className="h-8 w-8" />
           <span className="sr-only">Next slide</span>
